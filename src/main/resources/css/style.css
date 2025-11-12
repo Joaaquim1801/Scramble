@@ -1,0 +1,132 @@
+@font-face {
+    -fx-font-family: 'Poppins';
+    -fx-src: url('fonts/Poppins-Regular.ttf');
+}
+
+@font-face {
+    -fx-font-family: 'Poppins';
+    -fx-src: url('fonts/Poppins-Bold.ttf');
+}
+
+@font-face {
+    -fx-font-family: 'Poppins';
+    -fx-src: url('fonts/Poppins-Medium.ttf');
+}
+
+@font-face {
+    -fx-font-family: 'Poppins';
+    -fx-src: url('fonts/Poppins-Regular.ttf');
+}
+
+@font-face {
+    -fx-font-family: 'Poppins';
+    -fx-src: url('fonts/Poppins-SemiBold.ttf');
+}
+
+.root{
+    -fx-background-color: #323031;
+}
+
+#box1{
+    -fx-fill: #177E89;
+    -fx-arc-width: 30;
+    -fx-arc-height: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 4.57, 0.08, 0, 4);
+}
+
+#generate{
+    -fx-background-color: #FFC857;
+    -fx-text-fill: white;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-font-family: 'Poppins';
+    -fx-font-size: 15px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 4.57, 0.08, 0, 4);
+
+}
+
+#buttonTransparent{
+    -fx-background-color: transparent;
+}
+
+#history{
+    -fx-background-color: transparent;
+    -fx-border-color: #177E89;
+    -fx-border-width: 2;
+    -fx-text-fill: #177E89;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-family: 'Poppins';
+
+}
+
+#history_txt{
+    -fx-text-fill: #177E89;
+    -fx-font-weight: 700;
+
+}
+
+#scramble{
+    -fx-text-fill: rgba(178, 178, 178, 0.6);
+}
+
+.label{
+    -fx-text-fill: #FFFFFF;
+}
+
+#labelSemiBold{
+        -fx-font-family: 'Poppins';
+        -fx-font-weight: 700;
+        -fx-text-fill: rgba(255, 255, 255);
+}
+
+#labelthin{
+    -fx-font-family: 'Poppins';
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(255, 255, 255, 0.6);
+    -fx-font-size: 13;
+}
+
+#labelsize{
+    -fx-font-family: 'Poppins';
+    -fx-font-weight: 800;
+    -fx-text-fill: rgba(255, 255, 255, 0.6);
+    -fx-font-size: 9
+}
+
+.check-box .box {
+    -fx-background-color: #084C61;
+    -fx-border-color: #063B4B;
+    -fx-border-radius: 4;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #FFC857;
+    -fx-border-color: #FFFFFF;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+#sliderSize .track{
+     -fx-background-color: #084C61;
+     -fx-background-radius: 10;
+     -fx-pref-height: 3;
+}
+
+#sliderSize .thumb{
+    -fx-background-color: #FFC857;
+}
+
+#sliderSize .thumb:pressed{
+    -fx-background-color: #DFB04F;
+}
+
+#sliderSize .thumb:hover{
+    -fx-background-color: #DFB04F;
+}
+
+
+
